@@ -1,0 +1,24 @@
+package User;
+
+public class User {
+
+    private int userID;
+    private String name;
+
+    public User(int userID, String name) {
+
+        this.userID = userID;
+        this.name = name;
+    }
+
+    public void displayUser() {
+
+        System.out.println("User ID : " + userID);
+        System.out.println("User Name : " + name);
+    }
+
+    public String getName() {
+
+        return name;
+    }
+}
